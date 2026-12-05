@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch server.js",
-    "start": "node server.js"
+    "dev": "node initiate && node --watch server.js",
+    "start": "node initiate && node server.js"
   },
   "dependencies": {
     "express": "^4.19.2"
